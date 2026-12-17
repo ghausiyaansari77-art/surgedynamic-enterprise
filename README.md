@@ -50,34 +50,43 @@ An enterprise-grade **B2B Dynamic Pricing API-as-a-Service** built with **Java 2
 ## 🖥️ Platform Dashboard & Screenshots
 
 ### 01 — Dynamic Pricing Engine
-Dynamic Pricing Engine(<img width="1402" height="974" alt="Screenshot 2026-12-17 185905" src="https://github.com/user-attachments/assets/f4b95a7f-1446-4267-89bc-0457c3724576" />)
+<img width="500"  alt="Screenshot 2026-12-17 185905" src="https://github.com/user-attachments/assets/f4b95a7f-1446-4267-89bc-0457c3724576" />
 
 ### 02 — Quote Lifecycle & Idempotency
-![Quote Lifecycle](screenshots/quote-lifecycle.png)
+<img width="500"  alt="Screenshot 2026-12-17 190534" src="https://github.com/user-attachments/assets/e9fae7ee-bc6e-4c1c-b316-0400bd4237c7" />
+
 
 ### 03 — Multi-Tenant B2B Governance
-![Tenant Governance](screenshots/tenant-governance.png)
+<img width="500"  alt="Screenshot 2026-12-17 190643" src="https://github.com/user-attachments/assets/f4c405dc-9278-43aa-93cd-8274ef6896c3" />
+
 
 ### 04 — Geospatial Intelligence & Live Heatmaps
-![Geospatial Intelligence](screenshots/geospatial.png)
+<img width="500"  alt="Screenshot 2026-12-17 191000" src="https://github.com/user-attachments/assets/6f50c55f-e410-4936-b658-09c11cefb8bb" />
+
 
 ### 05 — Predictive Market Intelligence
-![Predictive Intelligence](screenshots/predictive-ai.png)
+<img width="500"  alt="Screenshot 2026-12-17 191116" src="https://github.com/user-attachments/assets/ce96a096-5d2e-402b-9411-b9c29a5dbd38" />
+
 
 ### 06 — Distributed Systems & Performance
-![Distributed Systems](screenshots/distributed-systems.png)
+<img width="500"  alt="Screenshot 2026-12-17 191226" src="https://github.com/user-attachments/assets/488f53ef-33b4-47b5-8f92-8fb5707b32f5" />
+
 
 ### 07 — Zero-Trust Security & API Gateway
-![Security Gateway](screenshots/security-gateway.png)
+<img width="500"  alt="Screenshot 2026-12-17 191343" src="https://github.com/user-attachments/assets/918aaf6f-1f95-4568-8b71-a15c9552296c" />
+
 
 ### 08 — Analytics & Observability
-![Observability](screenshots/observability.png)
+<img width="500"  alt="Screenshot 2026-12-17 191452" src="https://github.com/user-attachments/assets/7d9936af-9075-41b2-bbdf-f731cc6c5afb" />
+
 
 ### 09 — Pricing Governance & Reliability
-![Pricing Governance](screenshots/pricing-governance.png)
+<img width="500"  alt="Screenshot 2026-12-17 191731" src="https://github.com/user-attachments/assets/056f1b9a-7fb6-4f12-a2cf-1cf6b3adbd54" />
+
 
 ### 10 — Developer Platform & SDKs
-![Developer Platform](screenshots/developer-platform.png)
+<img width="500"  alt="Screenshot 2026-12-17 191838" src="https://github.com/user-attachments/assets/421c9f30-4b73-4c5f-b3aa-11ba7929c261" />
+
 
 ---
 
