@@ -4,6 +4,31 @@ An enterprise-grade **B2B Dynamic Pricing API-as-a-Service** built with **Java 2
 
 ---
 
+
+## 🚀 Live Demo & Deployment
+
+[![Live Dashboard](https://img.shields.io/badge/Live-Dashboard-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://surgedynamic-enterprise.vercel.app)
+[![Live API](https://img.shields.io/badge/Live-REST_API-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://surgedynamic-backend.onrender.com)
+[![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1-85EA2D?style=for-the-badge&logo=swagger&logoColor=white)](https://surgedynamic-backend.onrender.com/v3/api-docs)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ghausiyaansari77-art/surgedynamic-enterprise)
+
+| Resource | Access |
+| :--- | :--- |
+| 🌐 Live Dashboard | [Launch Application](https://surgedynamic-enterprise.vercel.app) |
+| ⚡ Backend REST API | [Access API](https://surgedynamic-backend.onrender.com) |
+| 📚 OpenAPI 3.1 Specification | [API Specification](https://surgedynamic-backend.onrender.com/v3/api-docs) |
+| 📖 Swagger UI | [Interactive API Documentation](https://surgedynamic-backend.onrender.com/swagger-ui/index.html) |
+| 💻 Source Code | [GitHub Repository](https://github.com/ghausiyaansari77-art/surgedynamic-enterprise) |
+
+### ☁️ Deployment Infrastructure
+
+- **Frontend:** Vercel
+- **Backend:** Render
+- **API Architecture:** REST & Server-Sent Events (SSE)
+- **API Documentation:** OpenAPI 3.1
+
+---
+
 ## 🏗️ System Architecture
 
     Incoming Request ──▶ [API Gateway Filter: REQ-ID | IP Allowlist | Replay Nonce Guard | Token Bucket RL]
