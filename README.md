@@ -50,7 +50,7 @@ An enterprise-grade **B2B Dynamic Pricing API-as-a-Service** built with **Java 2
 ## 🖥️ Platform Dashboard & Screenshots
 
 ### 01 — Dynamic Pricing Engine
-![Dynamic Pricing Engine](screenshots/pricing-engine.png)
+Dynamic Pricing Engine(<img width="1402" height="974" alt="Screenshot 2026-12-17 185905" src="https://github.com/user-attachments/assets/f4b95a7f-1446-4267-89bc-0457c3724576" />)
 
 ### 02 — Quote Lifecycle & Idempotency
 ![Quote Lifecycle](screenshots/quote-lifecycle.png)
